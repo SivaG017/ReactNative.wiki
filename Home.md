@@ -76,6 +76,7 @@ Example of Stack Navigation with react-navigation:
 
 ![image](https://github.com/user-attachments/assets/84e63d2a-965f-4247-aca0-5e22a809eed3)
 
+
 Expo is excellent for rapid development but may be limited in customizing certain native features compared to the React Native CLI.
 
 ### 7. Hot Reloading and Fast Refresh
@@ -103,4 +104,13 @@ Here's a simple React Native app that displays a button, which when pressed, inc
 
 ### Conclusion
 React Native is an excellent choice for building cross-platform mobile apps with a single codebase. By leveraging React's declarative style and powerful JavaScript ecosystem, developers can create performant and maintainable apps for both Android and iOS. Whether you're a web developer looking to expand into mobile development or an experienced mobile developer, React Native provides a rich toolset to build robust mobile applications efficiently.
+
+Reference Links
+
+* [Official Documentation](https://reactnative.dev/docs/getting-started)
+* [Packages](https://www.npmjs.com/package/package)
+
+Thanks
+SK
+
  
