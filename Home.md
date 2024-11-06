@@ -13,6 +13,9 @@ React Native is an **open-source framework** developed by **Facebook** (now Meta
 Here are some key concepts that form the foundation of React Native development:
 
 ### 1. Components
+
+![image](https://github.com/user-attachments/assets/4a4ca58d-dba1-4987-bb6c-28fdfd1f8340)
+
 In React Native, like in React for the web, the building blocks of the app are components. Components are JavaScript functions or classes that return UI elements.
 
 **Functional Components:**
