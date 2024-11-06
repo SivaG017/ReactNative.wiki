@@ -1,1 +1,1 @@
-## React Native and it's basic## 
+# React Native and it's basic
