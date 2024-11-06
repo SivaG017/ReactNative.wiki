@@ -42,6 +42,7 @@ In JSX, the HTML tags (<View>, <Text>, etc.) are React Native components. You wr
 ![image](https://github.com/user-attachments/assets/d350e79b-6af7-4ddb-91a6-cc58a2bcc66f)
 
 **Props:** These are inputs that are passed to components from their parent components. Props allow components to be dynamic and customizable.
+
 ![image](https://github.com/user-attachments/assets/b4b9b19a-54a9-4837-939b-fcee10b9c6ff)
 
 
@@ -111,6 +112,7 @@ Reference Links
 * [Packages](https://www.npmjs.com/package/package)
 
 Thanks
+
 SK
 
  
